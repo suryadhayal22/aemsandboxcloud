@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/embitelapacpartnersandboxprogram" mode="merge"/>
+    <filter root="/content/embitelapacpartnersandboxprogram" mode="merge"/>
+    <filter root="/content/dam/embitelapacpartnersandboxprogram" mode="merge">
+        <exclude pattern="/content/dam/embitelapacpartnersandboxprogram(/.*)?"/>
+        <include pattern="/content/dam/embitelapacpartnersandboxprogram/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/embitelapacpartnersandboxprogram/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/embitelapacpartnersandboxprogram" mode="merge"/>
+</workspaceFilter>
